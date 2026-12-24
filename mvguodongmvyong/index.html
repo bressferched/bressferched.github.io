@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mv果冻mv_果冻质感音乐视频_梦幻氛围MV</title>
+<meta name="description" content="mv果冻mv是一个专注果冻质感影像的品牌官网，呈现梦幻色彩、柔光舞美与清新叙事，提供音乐视频定制、视觉风格解析与创意案例。">
+<meta name="keywords" content="mv果冻mv,果冻质感音乐视频,梦幻氛围MV,音乐视频定制">
+<link rel="canonical" href="https://www.mvguodong.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-2:#8f6bff;
+  --accent:#ff7aa8;
+  --mint:#3fd0b5;
+  --ink:#1c1a2e;
+  --muted:#5d5a74;
+  --line:#e4e2f0;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --shadow:0 12px 32px rgba(40,32,96,.10);
+  --radius:18px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(28px,4.4vw,52px);letter-spacing:.5px}
+h2{font-size:clamp(22px,2.6vw,32px)}
+h3{font-size:clamp(17px,1.5vw,20px)}
+p{margin:0 0 1em;color:var(--muted)}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.center{text-align:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.8em;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;padding:.85em 1.6em;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(91,75,214,.30);
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(91,75,214,.38)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand);box-shadow:none}
+.btn.ghost:hover{background:rgba(91,75,214,.08)}
+.btn.light{background:#fff;color:var(--brand)}
+
+/* ---------- Header ---------- */
+header{
+  position:sticky;top:0;z-index:60;background:rgba(246,245,252,.86);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;
+}
+.logo span{font-size:.62rem;letter-spacing:.18em;color:var(--muted);-webkit-text-fill-color:var(--muted);display:block;font-weight:600}
+nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav a{
+  padding:.55em .9em;border-radius:10px;font-size:.93rem;font-weight:600;color:var(--muted);
+  transition:color .2s,background .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);background:rgba(91,75,214,.09);outline:none}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.burger{
+  display:none;width:44px;height:42px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(56px,9vw,110px) 0 90px;
+  background:
+    radial-gradient(900px 500px at 12% -10%,rgba(143,107,255,.35),transparent 62%),
+    radial-gradient(700px 420px at 88% 8%,rgba(255,122,168,.30),transparent 60%),
+    radial-gradient(560px 380px at 60% 100%,rgba(63,208,181,.26),transparent 62%),
+    linear-gradient(180deg,#fbfaff,#f1effc);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,64px);align-items:center}
+.hero p.lead{font-size:clamp(15px,1.2vw,18px);max-width:40em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;list-style:none;padding:0}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand);font-weight:800}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.jelly-card{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid rgba(255,255,255,.75);
+  transform:rotate(1.4deg);
+}
+.jelly-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.float-tag{
+  position:absolute;background:rgba(255,255,255,.94);border-radius:14px;padding:.7em 1em;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand);
+  animation:floaty 5s ease-in-out infinite;
+}
+.float-tag.one{top:8%;left:-4%}
+.float-tag.two{bottom:10%;right:-3%;color:var(--accent);animation-delay:1.4s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.float-tag{animation:none}}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(52px,7vw,88px) 0}
+.section-head{max-width:52em;margin-bottom:2.4rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tag{
+  font-size:.78rem;font-weight:700;padding:.35em .9em;border-radius:999px;
+  background:rgba(91,75,214,.10);color:var(--brand);border:1px solid rgba(91,75,214,.18);
+}
+.alt-bg{background:linear-gradient(180deg,#fff,#f4f3fb)}
+
+/* value cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.7rem;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(143,107,255,.4)}
+.card .icon{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,rgba(143,107,255,.22),rgba(255,122,168,.22));color:var(--brand);margin-bottom:1rem;
+}
+
+/* filter + gallery */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.5em 1.1em;font-size:.86rem;font-weight:700;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative}
+.search-box input{
+  width:230px;max-width:100%;padding:.6em 1em .6em 2.3em;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.search-box::before{content:"⌕";position:absolute;left:.85em;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.work{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work .thumb{position:relative;overflow:hidden}
+.work .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(28,26,46,.72);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.28em .75em;border-radius:999px;letter-spacing:.05em;
+}
+.work-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.work-body h3{margin-bottom:.4em;font-size:1.02rem}
+.work-body p{font-size:.88rem;margin-bottom:1rem}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4em .9em;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;transition:.25s;
+  display:inline-flex;align-items:center;gap:.35em;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:rgba(255,122,168,.14);border-color:var(--accent);color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--mint))}
+.timeline li{position:relative;padding:0 0 1.6rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline b{display:block;color:var(--ink);font-size:.98rem}
+.timeline span.fin{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.06em}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split ul{padding-left:1.1em;color:var(--muted)}
+.split li{margin-bottom:.4em}
+
+/* service pricing-ish */
+.plan-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.plan{background:#fff;border-radius:var(--radius);padding:1.8rem;border:1px solid var(--line);display:flex;flex-direction:column}
+.plan.featured{border:2px solid var(--brand-2);box-shadow:var(--shadow);position:relative}
+.plan.featured::after{
+  content:"推荐";position:absolute;top:-13px;right:20px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.74rem;font-weight:700;padding:.28em .9em;border-radius:999px;
+}
+.plan h3{margin-bottom:.3em}
+.plan p{font-size:.88rem}
+.plan ul{list-style:none;padding:0;margin:.6rem 0 1.4rem;font-size:.88rem;color:var(--muted)}
+.plan li{padding-left:1.4em;position:relative;margin-bottom:.45em}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--mint);font-weight:800}
+.plan .btn{align-self:flex-start;margin-top:auto}
+
+/* FAQ */
+.faq{max-width:56em;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:rgba(91,75,214,.05)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .3s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#6f5be8 45%,#9a6bff 100%);
+  color:#fff;border-radius:26px;padding:clamp(30px,5vw,56px);text-align:center;position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;inset:-40% -10% auto auto;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,168,.55),transparent 70%);
+}
+.cta-band h2,.cta-band p{color:#fff;position:relative}
+.cta-band p{opacity:.9}
+.cta-band .btn{margin-top:1rem}
+
+/* footer */
+footer{background:#17152a;color:#c7c4dd;padding:56px 0 28px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .9em}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.55em}
+footer a{color:#c7c4dd;transition:color .2s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8f8ca8}
+.social{display:flex;gap:.6rem;margin-top:1rem}
+.social button{
+  width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:transparent;
+  color:#c7c4dd;cursor:pointer;font-size:.85rem;transition:.25s;
+}
+.social button:hover{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.75em 1.4em;border-radius:999px;font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:99;box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(91,75,214,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4%;gap:.2rem;box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;opacity:0;
+  }
+  nav ul.open{max-height:420px;opacity:1;padding:.6rem 4% 1rem}
+  nav a{display:block;padding:.75em .8em}
+  .burger{display:flex}
+  .nav-cta .btn{display:none}
+  .search-box input{width:100%}
+  .filter-bar{align-items:stretch}
+  .float-tag.one{left:0}
+  .float-tag.two{right:0}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap navbar">
+    <a class="logo" href="#top">mv果冻mv<span>JELLY MOTION STUDIO</span></a>
+    <nav aria-label="主导航">
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="primary-menu" aria-label="打开菜单">
+        <i></i><i></i><i></i>
+      </button>
+      <ul id="primary-menu">
+        <li><a href="#about">关于果冻美学</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#services">服务方案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn" type="button" id="copyLink">复制链接</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">JELLY TEXTURE · MUSIC VIDEO</span>
+        <h1>mv果冻mv：用果冻质感的影像，包裹每一首好歌</h1>
+        <p class="lead">mv果冻mv专注梦幻氛围音乐视频的策划与制作。我们把果冻般的通透、柔软与弹性转译为镜头语言——高饱和柔光、错位折射、半透明色彩层叠，让旋律拥有可以被“看见”的质地。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">浏览果冻质感作品</a>
+          <a class="btn ghost" href="#services">了解创作方案</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>320+</b><span>已完成音乐视频项目</span></li>
+          <li><b>8年</b><span>果冻质感影像研究</span></li>
+          <li><b>46组</b><span>长期合作音乐人</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="jelly-card">
+          <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=900&q=70" alt="mv果冻mv拍摄现场中的柔光与半透明果冻质感置景" loading="eager" width="900" height="675">
+        </div>
+        <span class="float-tag one">柔光折射 · 果冻色层</span>
+        <span class="float-tag two">胶片颗粒 + 清透高光</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">ABOUT THE LOOK</span>
+        <h2>什么是果冻质感，它为什么适合音乐视频</h2>
+        <p>在 mv果冻mv 的创作体系里，“果冻”不是滤镜，而是一整套可复用的视觉方法：透明材质、可控溢光、边缘柔化与动态弹性。它把抽象的情绪变成有重量、有温度的画面，尤其适合抒情流行、City Pop、电子与独立民谣。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">◍</div>
+          <h3>通透感：让色彩有呼吸</h3>
+          <p>通过树脂、凝胶与亚克力材质控制透光率，让高光不刺眼、暗部不发闷，画面像含着一层水。适合表达清澈、轻盈的青春叙事。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>弹性感：让情绪有节奏</h3>
+          <p>镜头推拉与转场加入轻微回弹，结合音乐节拍做变速，使 mv果冻mv 的成片拥有天然的律动，观众会“跟着画面呼吸”。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">✧</div>
+          <h3>氛围感：让叙事更柔软</h3>
+          <p>柔光箱配合彩色氛围灯，低饱和背景与高饱和主体形成对比，既保护人物肤质，也让梦幻氛围音乐视频的场景更具记忆点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">SELECTED WORKS</span>
+        <h2>果冻质感作品案例</h2>
+        <p>以下为 mv果冻mv 参与策划、拍摄与后期的代表性音乐影像项目。可按风格标签筛选，也可直接搜索关键词找到你关心的题材。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="作品风格筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="pop" aria-pressed="false">流行抒情</button>
+          <button class="chip" data-filter="citypop" aria-pressed="false">City Pop</button>
+          <button class="chip" data-filter="electronic" aria-pressed="false">电子</button>
+          <button class="chip" data-filter="folk" aria-pressed="false">独立民谣</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品名或艺人" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <article class="work" data-cat="pop" data-key="海盐气泡 林知夏 流行抒情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="mv果冻mv流行抒情作品海盐气泡中的柔光人像场景" loading="lazy" width="700" height="438">
+            <span class="badge">流行抒情</span>
+          </div>
+          <div class="work-body">
+            <h3>《海盐气泡》— 林知夏</h3>
+            <p>以半透明蓝绿树脂为前景，营造水下般的果冻折射，配合缓慢回弹转场，讲一段海边盛夏的告别。</p>
+            <div class="work-meta">
+              <span>2026 / 4分12秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="citypop" data-key="霓虹布丁 周斯年 City Pop">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="mv果冻mv City Pop作品霓虹布丁的彩色灯光舞台" loading="lazy" width="700" height="438">
+            <span class="badge">City Pop</span>
+          </div>
+          <div class="work-body">
+            <h3>《霓虹布丁》— 周斯年</h3>
+            <p>夜间天台、霓虹反光与果冻色块的组合，用低机位穿越透明方块，制造复古又清新的都市漂浮感。</p>
+            <div class="work-meta">
+              <span>2026 / 3分48秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="electronic" data-key="凝胶星系 陈屿电子 电子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=700&q=70" alt="mv果冻mv电子音乐作品凝胶星系的异形透明装置" loading="lazy" width="700" height="438">
+            <span class="badge">电子</span>
+          </div>
+          <div class="work-body">
+            <h3>《凝胶星系》— 陈屿电子</h3>
+            <p>大量使用可变形凝胶装置与频闪节奏剪辑，画面随鼓点产生形变，是梦幻氛围MV中实验性最强的一支。</p>
+            <div class="work-meta">
+              <span>2025 / 4分05秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="folk" data-key="午后弹窗 苏禾 独立民谣">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="mv果冻mv独立民谣作品午后弹窗中的木质室内与柔光" loading="lazy" width="700" height="438">
+            <span class="badge">独立民谣</span>
+          </div>
+          <div class="work-body">
+            <h3>《午后弹窗》— 苏禾</h3>
+            <p>克制的手持镜头与自然光，仅用一层果冻状薄纱滤光，把民谣的松弛感做到了日常却不平淡。</p>
+            <div class="work-meta">
+              <span>2025 / 3分30秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="pop" data-key="糖霜告白 许清和 流行抒情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=700&q=70" alt="mv果冻mv流行抒情作品糖霜告白的粉色柔光双人镜头" loading="lazy" width="700" height="438">
+            <span class="badge">流行抒情</span>
+          </div>
+          <div class="work-body">
+            <h3>《糖霜告白》— 许清和</h3>
+            <p>粉白主色调，糖霜般的粉末慢动作与果冻反射叠加，甜而不腻，适合作为单曲宣传主视觉。</p>
+            <div class="work-meta">
+              <span>2025 / 3分57秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="citypop" data-key="玻璃汽水 组合DIO City Pop">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520637836862-4d197d17c11a?auto=format&fit=crop&w=700&q=70" alt="mv果冻mv City Pop作品玻璃汽水的透明玻璃质感道具" loading="lazy" width="700" height="438">
+            <span class="badge">City Pop</span>
+          </div>
+          <div class="work-body">
+            <h3>《玻璃汽水》— 组合DIO</h3>
+            <p>以汽水气泡与水波折射作为全片母题，果冻质感与人声合唱段落呼应，色彩明快、结构工整。</p>
+            <div class="work-meta">
+              <span>2024 / 4分20秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="alt-bg">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">HOW WE BUILD THE JELLY</span>
+        <h2>一支 mv果冻mv 的诞生路径</h2>
+        <p>我们坚持“先定质感、再做叙事”。果冻质感的实现高度依赖前期材质测试，因此每个项目都会在正式拍摄前完成一轮小样验证，确保色彩与光线可控。</p>
+        <ul>
+          <li>歌词语义拆解，提取三组核心情绪色</li>
+          <li>材质小样测试，确认透光率与折射角度</li>
+          <li>分镜与节拍对齐，转场点位精确到帧</li>
+          <li>现场柔光布控，保证高光柔润不过曝</li>
+          <li>后期调色统一果冻色彩体系，输出多平台版本</li>
+        </ul>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <span class="fin">STEP 01</span>
+          <b>需求沟通与风格定位</b>
+          <p>了解歌曲题材、受众与投放平台，确定果冻质感的浓淡程度。</p>
+        </li>
+        <li>
+          <span class="fin">STEP 02</span>
+          <b>概念脚本与情绪板</b>
+          <p>产出色卡、材质参考与关键视觉，明确梦幻氛围MV的整体基调。</p>
+        </li>
+        <li>
+          <span class="fin">STEP 03</span>
+          <b>勘景与材质测试</b>
+          <p>搭建小型置景验证折射与溢光效果，提前规避现场风险。</p>
+        </li>
+        <li>
+          <span class="fin">STEP 04</span>
+          <b>拍摄执行</b>
+          <p>采用轻量化机组，保证艺人状态自然，动作与节拍同步。</p>
+        </li>
+        <li>
+          <span class="fin">STEP 05</span>
+          <b>剪辑调色与交付</b>
+          <p>统一果冻色彩体系，交付横版、竖版与短切片版本。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">CREATIVE PACKAGES</span>
+        <h2>音乐视频定制方案</h2>
+        <p>无论你是独立音乐人、厂牌还是品牌内容团队，都能在 mv果冻mv 找到匹配预算与周期的制作方案。以下方案均可按需裁剪组合。</p>
+      </div>
+      <div class="plan-list">
+        <article class="plan reveal">
+          <h3>灵感快拍</h3>
+          <p>单场景轻量拍摄，适合单曲宣传与试听片段。</p>
+          <ul>
+            <li>1 组果冻质感置景</li>
+            <li>1 天拍摄周期</li>
+            <li>基础调色与字幕包装</li>
+            <li>交付横版 + 竖版</li>
+          </ul>
+          <a class="btn ghost" href="#top">咨询档期</a>
+        </article>
+        <article class="plan featured reveal">
+          <h3>质感定制</h3>
+          <p>多场景叙事，完整呈现果冻质感的视觉体系。</p>
+          <ul>
+            <li>3–4 组材质与场景设计</li>
+            <li>前期材质测试与小样验证</li>
+            <li>2 天拍摄 + 专业后期调色</li>
+            <li>多平台版本与短切片</li>
+          </ul>
+          <a class="btn" href="#top">预约沟通</a>
+        </article>
+        <article class="plan reveal">
+          <h3>厂牌年度合作</h3>
+          <p>面向持续发片的团队，统一视觉资产与规范。</p>
+          <ul>
+            <li>年度视觉手册制定</li>
+            <li>批量项目季度排期</li>
+            <li>专属材质库与色彩模板</li>
+            <li>优先响应与快速返稿</li>
+          </ul>
+          <a class="btn ghost" href="#top">获取报价</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head center reveal" style="margin-inline:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于果冻质感音乐视频的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">果冻质感会不会让画面显得廉价？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不会，关键在于材质与光线控制。我们通过可控溢光和低饱和背景压制杂色，让果冻质感服务于情绪，而不是堆砌效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一支 mv果冻mv 从立项到交付大概需要多久？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常规定制方案约 4 至 6 周，包含概念确认、材质测试、拍摄与后期。若档期紧张，可启用轻量快拍方案压缩至 2 周内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄是否必须使用实景，可以用纯棚拍吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>完全可以。多数果冻质感项目在棚内完成，透光材质与柔光布控更易精确复制，后期也更容易保持色彩统一。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交付格式是否支持短视频平台竖版？<span class="plus">+</span></button>
+          <div class="faq-a"><p>支持。我们在分镜阶段就会预留竖版构图安全区，交付时同步提供横版、竖版及 15 秒短切片，便于多平台分发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否只做后期调色，不参与拍摄？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。我们提供独立的果冻质感调色服务，会根据原始素材评估是否具备可塑空间，并给出可行的调整方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>让下一首歌，拥有一层会呼吸的果冻</h2>
+        <p>告诉我们你的歌曲、受众与投放计划，mv果冻mv 会在两个工作日内给出质感方向建议与档期反馈。</p>
+        <a class="btn light" href="#top">开启创意沟通</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>mv果冻mv</h4>
+        <p style="color:#a9a6c4;font-size:.88rem">专注果冻质感影像的音乐视频创作团队，以柔光、通透与律动，为独立音乐人与厂牌提供可持续使用的视觉资产。</p>
+        <div class="social" aria-label="社交入口">
+          <button type="button" aria-label="微博">微</button>
+          <button type="button" aria-label="小红书">书</button>
+          <button type="button" aria-label="哔哩哔哩">B</button>
+        </div>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">果冻美学</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#services">服务方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作方向</h4>
+        <ul>
+          <li><a href="#works">流行抒情影像</a></li>
+          <li><a href="#works">City Pop 夜景</a></li>
+          <li><a href="#works">电子实验视觉</a></li>
+          <li><a href="#works">独立民谣记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作信息</h4>
+        <ul>
+          <li>合作邮箱：hello@mvguodong.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>接单范围：全国可飞，支持远程后期</li>
+          <li><a href="#faq">查看常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 mv果冻mv · 果冻质感音乐视频创作团队</span>
+      <span>果冻质感 · 梦幻氛围MV · 音乐视频定制</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),
+      menu=document.getElementById('primary-menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'关闭菜单':'打开菜单');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，欢迎分享给你的制作伙伴');},
+        function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip'),
+      works=document.querySelectorAll('.work'),
+      search=document.getElementById('workSearch'),
+      gallery=document.getElementById('gallery'),
+      current='all';
+  var emptyTip=document.createElement('p');
+  emptyTip.className='empty';
+  emptyTip.textContent='没有找到匹配的作品，试试其他标签或更换关键词。';
+  emptyTip.style.display='none';
+  gallery.appendChild(emptyTip);
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase(),shown=0;
+    works.forEach(function(w){
+      var catOk=current==='all'||w.dataset.cat===current;
+      var keyOk=!q||(w.dataset.key||'').toLowerCase().indexOf(q)>-1;
+      var ok=catOk&&keyOk;
+      w.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');
+      current=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span'),
+          n=parseInt(span.textContent,10),
+          on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      span.textContent=on?n-1:n+1;
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"mv果冻mv",
+  "alternateName":"果冻质感音乐视频工作室",
+  "url":"https://www.mvguodong.example/",
+  "description":"mv果冻mv专注果冻质感影像的音乐视频创作，提供梦幻氛围MV的策划、拍摄、调色与多平台交付服务。",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "sameAs":["https://www.mvguodong.example/works"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"合作咨询",
+    "email":"hello@mvguodong.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"mv果冻mv",
+  "url":"https://www.mvguodong.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mvguodong.example/#works?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
